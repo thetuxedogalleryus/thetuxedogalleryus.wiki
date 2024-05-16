@@ -1,0 +1,1 @@
+Elevate your wedding elegance with our premium tuxedo rentals. TheTuxedoGallery.com offers an array of **[wedding tuxedos for rent](https://thetuxedogallery.com/tuxedo-and-suits-for-rent/)**, ensuring your style matches your special day.
